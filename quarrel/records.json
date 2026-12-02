@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T02:20:12.133Z",
+  "updatedAt": "2026-12-02T02:20:28.160Z",
   "records": {
     "2026-12-01": {
       "quarrel": true,
@@ -37,6 +37,13 @@
       ],
       "note": "早上起床。我说肚子胀，引发争吵",
       "updatedAt": "2026-12-02T02:20:05.910Z"
+    },
+    "2026-11-23": {
+      "quarrel": false,
+      "level": null,
+      "tags": [],
+      "note": "",
+      "updatedAt": "2026-12-02T02:20:28.156Z"
     }
   }
 }
