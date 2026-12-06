@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T15:29:21.079Z",
+  "updatedAt": "2026-12-06T23:29:16.910Z",
   "records": {
     "2026-12-01": {
       "quarrel": true,
@@ -107,6 +107,13 @@
       "tags": [],
       "note": "差一点因为买胶布发生口角",
       "updatedAt": "2026-12-04T15:29:21.074Z"
+    },
+    "2026-12-05": {
+      "quarrel": false,
+      "level": null,
+      "tags": [],
+      "note": "",
+      "updatedAt": "2026-12-06T23:29:16.904Z"
     }
   }
 }
