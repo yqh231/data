@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:13:27.321Z",
+  "updatedAt": "2026-12-16T00:13:32.021Z",
   "records": {
     "2026-12-01": {
       "quarrel": true,
@@ -170,6 +170,13 @@
       "tags": [],
       "note": "",
       "updatedAt": "2026-12-16T00:13:27.315Z"
+    },
+    "2026-12-14": {
+      "quarrel": false,
+      "level": null,
+      "tags": [],
+      "note": "",
+      "updatedAt": "2026-12-16T00:13:32.015Z"
     }
   }
 }
